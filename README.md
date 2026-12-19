@@ -243,3 +243,8 @@ All metrics below were measured on CPU (`torch 2.14.1+cpu`) using `datasets/proc
 - GPU acceleration (CUDA) or ONNX Runtime / INT8 quantization to reduce batch evaluation latency.
 - Sentence-level claim decomposition before NLI and embedding scoring to prevent passage-length dilution.
 - Persistent database storage (SQLite/PostgreSQL) for evaluation job history and audit logs.
+
+Project Contributors
+Kapish Kr. Srivastava (231b155@juetguna.in)
+Abhishek Bhade (231b006@juetguna.in)
+Shevya Singh (231b310@juetguna.in)
