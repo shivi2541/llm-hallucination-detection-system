@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Model checkpoints and downloaded datasets
+datasets/raw/
+datasets/processed/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+models/
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Additional environment files
+.env.*
+!.env.example
+
+# Python virtual environments
+backend/venv/
+backend/env/
+
+# Frontend environment files
+frontend/.env.*
+
+# Build and cache files
+.cache/
+hf_cache/
+coverage/
